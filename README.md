@@ -8,4 +8,4 @@ final-year **B.Tech Information Technology (2027)** student at **Institute of Ad
   - **TicketCraft:** Full-stack event ticketing and seat reservation web application with seat tracking and role-based access
   - **Intelligent Risk-Based 2FA System:** Authentication web prototype combining Python, Flask, and risk-based login verification
   - **ForensiTwin:** Digital accident reconstruction system built as my 7th-semester engineering project
-- 📫 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/gauravsuthar1)
+- 📫 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/gauravsuthar12)
